@@ -326,7 +326,7 @@ export default function App() {
             pair of eyes on? My inbox is open.
           </p>
           <a href="mailto:mhatreyuvraj@gmail.com" className="contact-email">
-            your.email@example.com
+            mhatreyuvraj00@gmail.com
           </a>
           <div className="socials">
             <a href="https://github.com/yuvrajmhatre45/electronic-shop-" target="_blank" rel="noreferrer">GitHub</a>
