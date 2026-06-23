@@ -329,7 +329,7 @@ export default function App() {
             your.email@example.com
           </a>
           <div className="socials">
-            <a href="https://github.com/yourhandle" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://github.com/yuvrajmhatre45/electronic-shop-" target="_blank" rel="noreferrer">GitHub</a>
             <a href="https://linkedin.com/in/yourhandle" target="_blank" rel="noreferrer">LinkedIn</a>
             <a href="https://twitter.com/yourhandle" target="_blank" rel="noreferrer">Twitter</a>
           </div>
