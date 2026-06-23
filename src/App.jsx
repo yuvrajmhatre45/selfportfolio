@@ -325,7 +325,7 @@ export default function App() {
             Have a project, a role, or just a tricky UI problem you want a second
             pair of eyes on? My inbox is open.
           </p>
-          <a href="mailto:your.email@example.com" className="contact-email">
+          <a href="mailto:mhatreyuvraj@gmail.com" className="contact-email">
             your.email@example.com
           </a>
           <div className="socials">
